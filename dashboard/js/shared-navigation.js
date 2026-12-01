@@ -72,7 +72,7 @@
       }).join('')
     ).join('');
     sidebar.innerHTML =
-      '<div class="of-nav-brand"><img class="of-nav-brand-logo" src="/assets/officeflow-logo-inverse.svg" alt="OfficeFlow" width="208" height="45"><div class="of-nav-brand-sub">Africa’s Office Operating System</div></div>' +
+      '<div class="of-nav-brand"><img class="of-nav-brand-logo" src="/assets/officeflow-logo-inverse.svg" alt="OfficeFlow" width="208" height="45"><div class="of-nav-brand-sub">Africa’s Office Operating System</div><div class="of-nav-brand-tagline">From Organisational Activity to Measurable Results</div></div>' +
       '<nav class="of-nav-list"><a class="of-nav-link'+(path==='index.html'?' is-active':'')+'" href="/dashboard/index.html"><i class="fas fa-home" aria-hidden="true"></i><span>Dashboard</span></a>'+links+'</nav>' +
       '<div class="of-nav-footer"><span class="of-nav-user">OfficeFlow Workspace</span><button type="button" id="of-nav-logout">Logout</button></div>';
     if (!original) {
@@ -86,6 +86,7 @@
       .of-nav-brand{padding:18px 18px 16px;border-bottom:1px solid rgba(255,255,255,.13);flex-shrink:0}\n      .of-nav-brand-logo{display:block;width:208px;max-width:100%;height:auto}
       .of-nav-brand-title{font:700 23px/1.2 Inter,Arial,sans-serif;letter-spacing:.2px;color:#fff}
       .of-nav-brand-sub{font:12px/1.5 Inter,Arial,sans-serif;color:#c7d2e8;margin-top:5px}
+      .of-nav-brand-tagline{font:10px/1.45 Inter,Arial,sans-serif;color:#c6a86a;margin-top:3px;max-width:210px}
       .of-nav-list{padding:10px 10px 16px;overflow-y:auto;flex:1;min-height:0}
       .of-nav-section{font:700 10px/1.4 Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:1.2px;color:#c6a86a;padding:17px 10px 7px}
       .of-nav-link{display:flex;align-items:center;gap:10px;padding:9px 10px;margin:2px 0;border-radius:7px;color:#d8e0ef!important;text-decoration:none!important;font:500 12px/1.35 Inter,Arial,sans-serif;transition:background .15s,color .15s}
