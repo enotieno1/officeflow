@@ -2,10 +2,10 @@
 **Version:** November 2026  
 **Brand:** OfficeFlow  
 **Descriptor:** Africa's Office Operating System  
-**Tagline:** Making Operations Simpler
+**Tagline:** From Organisational Activity to Measurable Results
 
 ## Positioning
-OfficeFlow is one secure workspace for HR, finance, workflows and documents, designed for growing African organisations. The brand should communicate operational clarity, accountability, control and practical usefulness—not inflated enterprise claims.
+OfficeFlow is one connected workspace for HR, finance, workflows and documents, designed for growing African organisations. The brand should communicate operational clarity, accountability, control and measurable progress—not inflated enterprise claims.
 
 ## Visual identity
 - **Primary navy:** #16213E
@@ -32,7 +32,7 @@ OfficeFlow is one secure workspace for HR, finance, workflows and documents, des
 - Describe current capability precisely. Distinguish implemented, tested, configured and planned functionality.
 
 ## Approved core message
-"OfficeFlow brings HR, finance, workflows and documents into one secure workspace—helping growing organisations structure everyday operations and keep work accountable."
+"OfficeFlow brings HR, finance, workflows and documents into one connected workspace—helping growing organisations structure everyday operations, keep work accountable and measure progress."
 
 ## Approved product narrative
 "Request → Route → Review / Approve → Execute → Audit."
